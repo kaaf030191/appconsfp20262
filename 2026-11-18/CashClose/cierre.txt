@@ -1,0 +1,6 @@
+CIERRE DE CAJA
+Total recaudado: S/3650.44
+Número de ventas: 50
+Unidades vendidas: 209
+Promedio por venta: S/73.0088
+Venta de mayor monto: código 1028 (S/210.5 - Alta)
